@@ -1,0 +1,13 @@
+{
+  "name": "sei40kr-private",
+  "owner": {
+    "name": "Seong Yong-ju"
+  },
+  "plugins": [
+    {
+      "name": "sei40kr-private-skills",
+      "description": "Private agent skills for sei40kr's own use.",
+      "source": "./"
+    }
+  ]
+}

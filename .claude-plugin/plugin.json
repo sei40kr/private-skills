@@ -1,0 +1,8 @@
+{
+  "name": "sei40kr-private-skills",
+  "description": "Private agent skills for sei40kr's own use.",
+  "author": {
+    "name": "Seong Yong-ju"
+  },
+  "repository": "https://github.com/sei40kr/private-skills"
+}
